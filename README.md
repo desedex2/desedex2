@@ -1,8 +1,19 @@
-### ¡Hola! Soy José Ángel González
+Hola, soy José Ángel González
 
-Estudiante de **1º DAW** en el **IES Luis Vives** (Leganés) y futuro desarrollador de software.
+Soy estudiante de 1º de Desarrollo de Aplicaciones Web (DAW) en el IES Luis Vives, en Leganés. 
 
-* **Actualmente trabajando en:** Mis primeras prácticas y ejercicios con **C#, HTML y CSS**, además de colaboración con Git y GitHub.
-* **Aprendiendo:** Fundamentos de programación, desarrollo web y control de versiones.
-* **Objetivo:** Seguir mejorando cada día escribiendo código claro y útil.
-* **Contacto:** joseaangelgonzalezz@gmail.com
+En qué estoy trabajando ahora
+* Programación y desarrollo web: creando mis primeras prácticas y ejercicios con C#, HTML y CSS.
+* Control de versiones: usando Git y GitHub para gestionar repositorios y practicar flujos de trabajo.
+* Sistemas informáticos: trabajando con máquinas virtuales y configuración de entornos.
+* Bases de datos: diseñando y practicando con el modelo entidad-relación.
+* Fundamentos de la nube: dando los primeros pasos con una introducción a AWS.
+
+Qué estoy aprendiendo:
+Estoy asentando las bases de la programación: desde el código y la interfaz web hasta las bases de datos, los entornos virtualizacion y los servicios en la nube.
+
+Objetivo:
+Seguir ganando práctica en cada módulo, entender bien los fundamentos de cada tecnología y acostumbrarme a trabajar de forma ordenada y constante.
+
+Contacto:
+Puedes escribirme a joseaangelgonzalezz@gmail.com. 
